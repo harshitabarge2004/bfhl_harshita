@@ -35,10 +35,12 @@ public class ResponseDto {
 
     // --- getters & setters ---
 
+    @JsonProperty("is_success")
     public boolean isSuccess() {
         return isSuccess;
     }
 
+    @JsonProperty("is_success")
     public void setSuccess(boolean success) {
         isSuccess = success;
     }

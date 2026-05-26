@@ -11,12 +11,17 @@ public class RequestDto {
     @NotNull(message = "data field must not be null")
     private List<String> data;
 
-    @JsonProperty("data")
+    public RequestDto() {
+    }
+
+    public RequestDto(List<String> data) {
+        this.data = data;
+    }
+
     public List<String> getData() {
         return data;
     }
 
-    @JsonProperty("data")
     public void setData(List<String> data) {
         this.data = data;
     }
